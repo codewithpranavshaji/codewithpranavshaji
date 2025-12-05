@@ -1,16 +1,18 @@
-## Hi there 👋
+# 💫 About Me:
+Security-Focused Developer | Wireless Communication Enthusiast | Embedded Systems Builder<br><br>I’m a 3rd-year Computer Science student exploring how secure communication, embedded hardware, and wireless mesh networks can come together to build real-world systems.<br>My work revolves around designing devices and apps that are private, resilient, and intelligent.<br><br>🔐 What I’m Working On<br><br>End-to-end encrypted chat system<br>• Custom socket-based communication<br>• RSA key pairs, secure key storage, login flows<br>• Friends list, user search, real-time messaging<br>• Exploring ECDH, XChaCha20, hybrid encryption<br><br>LoRa & BLE communication experiments<br>• Mesh-capable long-range communication systems<br>• Inspired by Meshtastic-style routing<br>• Studying protocol security and combined encryption approaches<br><br>ESP32-based hardware projects<br>• Flipper-Zero–style multifunction tool<br>• LoRa/BLE radios, NRF24L01, RFID, IR, SD storage<br>• ILI9341 TFT display using TFT_eSPI<br>• Intelligent water temperature controller (Peltier + DS18B20)<br><br><br>📡 Tech I Work With<br><br>Security & Cryptography<br><br>RSA, ECDH, XChaCha20, Hybrid encryption<br><br>Secure key storage (.pem + alternatives)<br><br>Authentication, session management, socket encryption<br><br><br>Wireless & Networking<br><br>LoRa, BLE, NRF24L01<br><br>Mesh networking concepts<br><br>Routing, packet structure, link-layer security<br><br><br>Embedded Systems<br><br>ESP32, Arduino environment<br><br>ILI9341 TFT display<br><br>Sensors, H-bridges, real-time control<br><br>RFID, IR, SD modules, LoRa, NRF24L01<br><br><br>Full-Stack<br><br>Backend: Python, Flask, Sockets<br><br>Frontend: React<br><br>Database: SQLite<br><br>REST APIs, user login systems, real-time communication<br><br><br>🚀 What I’m Learning Next<br><br>Advanced cryptographic systems<br><br>Secure protocol design<br><br>Improving reliability of mesh communication<br><br>Hardware-assisted security for embedded devices<br><br><br>🎯 My Goals<br><br>Build a secure LoRa communication device<br><br>Implement modern encryption across embedded + software<br><br>Create real-world tools for privacy and communication<br><br>Contribute to open-source security and wireless projects<br><br><br>📬 Let’s Connect<br>If you're working on secure messaging, wireless networks, embedded IoT, or cryptography, I’d love to collaborate or learn from your work.<br>
 
-<!--
-**codewithpranavshaji/codewithpranavshaji** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Pranav Shaji) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:pranavshajiofficial@gmail.com) 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# 💻 Tech Stack:
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Linode](https://img.shields.io/badge/linode-00A95C?style=for-the-badge&logo=linode&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.vercel.app/api?username=codewithpranavshaji&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://nirzak-streak-stats.vercel.app/?user=codewithpranavshaji&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=codewithpranavshaji&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+
+---
+[![](https://visitcount.itsvg.in/api?id=codewithpranavshaji&icon=0&color=0)](https://visitcount.itsvg.in)
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
